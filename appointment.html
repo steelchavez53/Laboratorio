@@ -9,7 +9,7 @@
   <meta name="keywords" content="">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/favicon.ico" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
@@ -65,36 +65,33 @@
         <a href="index.html" class="logo d-flex align-items-center">
           <!-- Uncomment the line below if you also wish to use an image logo -->
           <!-- <img src="assets/img/logo.webp" alt=""> -->
-          <h1 class="sitename">Clinic</h1>
+          <img src="assets/img/lab.png" alt="ILABMEDIC Laboratorio Especializado">
         </a>
 
         <nav id="navmenu" class="navmenu">
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="departments.html">Departments</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="doctors.html">Doctors</a></li>
-            <li class="dropdown"><a href="#"><span>More Pages</span> <i
-                  class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="department-details.html">Department Details</a></li>
-                <li><a href="service-details.html">Service Details</a></li>
-                <li><a href="appointment.html" class="active">Appointment</a></li>
-                <li><a href="testimonials.html">Testimonials</a></li>
-                <li><a href="faq.html">Frequently Asked Questions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="terms.html">Terms</a></li>
-                <li><a href="privacy.html">Privacy</a></li>
-                <li><a href="404.html">404</a></li>
-              </ul>
+            <li><a href="index.html" class="active">INICIO</a></li>
+            <li><a href="about.html">ACERCA DE </a></li>
+            <li><a href="departments.html">DEPARTAMENTOS</a></li>
+            <li><a href="services.html">SERVICIOS</a></li>
+
+           <!-- <li class="dropdown"><a href="#"><span>More Pages</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="department-details.html">Department Details</a></li>
+              <li><a href="service-details.html">Service Details</a></li>
+              <li><a href="appointment.html">Appointment</a></li>
+              <li><a href="testimonials.html">Testimonials</a></li>
+              <li><a href="faq.html">Frequently Asked Questions</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="terms.html">Terms</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+              <li><a href="404.html">404</a></li>
+            </ul>
             </li>
-            <li class="dropdown"><a href="#"><span>Dropdown</span> <i
-                  class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
               <ul>
                 <li><a href="#">Dropdown 1</a></li>
-                <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i
-                      class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
                   <ul>
                     <li><a href="#">Deep Dropdown 1</a></li>
                     <li><a href="#">Deep Dropdown 2</a></li>
@@ -107,8 +104,8 @@
                 <li><a href="#">Dropdown 3</a></li>
                 <li><a href="#">Dropdown 4</a></li>
               </ul>
-            </li>
-            <li><a href="contact.html">Contact</a></li>
+            </li>-->
+            <li><a href="contact.html">CONTACTO</a></li>
           </ul>
           <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -118,278 +115,735 @@
     </div>
 
   </header>
+<br>
+<main class="main">
 
-  <main class="main">
+  <!-- Header con fondo oscuro y elegante -->
+  <div class="page-title py-5" style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); color: #ffffff;">
+    <div class="container py-3 text-center">
+      <span class="badge rounded-pill bg-primary bg-opacity-25 text-info px-3 py-2 fw-semibold mb-3" style="border: 1px solid rgba(13, 202, 240, 0.3);">
+        <i class="bi bi-clock-fill me-1"></i> Reserva en 2 minutos
+      </span>
+      <h1 class="display-5 fw-bold mb-2">Agenda tu Prueba de Laboratorio</h1>
+      <p class="text-white-50 max-w-600 mx-auto fs-6">
+        Selecciona tu servicio, elige la fecha y hora que mejor te convenga y listo. Nos encargamos del resto.
+      </p>
+    </div>
+  </div><!-- End Page Title -->
 
-    <!-- Page Title -->
-    <div class="page-title">
-      <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1 class="heading-title">Appointment</h1>
-              <p class="mb-0">
-                Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo
-                odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum
-                debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat
-                ipsum dolorem.
-              </p>
-            </div>
+  <!-- Appointment Section -->
+  <section id="appointment" class="appointment section py-5" style="background-color: #f4f7fa;">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="row g-4">
+        
+        <!-- Formulario Principal -->
+        <div class="col-lg-8" data-aos="fade-right" data-aos-delay="200">
+          <div class="bg-white p-4 p-md-5 rounded-4 border shadow-sm">
+            
+            <form action="forms/book-appointment.php" method="post" class="php-email-form">
+              
+              <!-- Paso 1: Tipo de Servicio -->
+              <div class="step-section mb-4">
+                <div class="d-flex align-items-center mb-3">
+                  <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 28px; height: 28px;">1</span>
+                  <h5 class="fw-bold m-0" style="color: #0b2545;">¿Dónde prefieres tu atención?</h5>
+                </div>
+                
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input type="radio" class="btn-check" name="service_type" id="service_sede" value="En Sede Principal" checked>
+                    <label class="btn btn-outline-primary w-100 p-3 text-start rounded-3 h-100 d-flex align-items-center gap-3" for="service_sede">
+                      <i class="bi bi-building-check fs-2"></i>
+                      <div>
+                        <strong class="d-block">Atención en Sede</strong>
+                        <small class="text-muted d-block">Visítanos en nuestras instalaciones</small>
+                      </div>
+                    </label>
+                  </div>
+
+                  <div class="col-md-6">
+                    <input type="radio" class="btn-check" name="service_type" id="service_domicilio" value="Toma a Domicilio">
+                    <label class="btn btn-outline-primary w-100 p-3 text-start rounded-3 h-100 d-flex align-items-center gap-3" for="service_domicilio">
+                      <i class="bi bi-house-heart fs-2"></i>
+                      <div>
+                        <strong class="d-block">Toma a Domicilio</strong>
+                        <small class="text-muted d-block">Vamos hasta tu hogar u oficina</small>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 text-muted opacity-25">
+
+              <!-- Paso 2: Información Personal -->
+              <div class="step-section mb-4">
+                <div class="d-flex align-items-center mb-3">
+                  <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 28px; height: 28px;">2</span>
+                  <h5 class="fw-bold m-0" style="color: #0b2545;">Datos del Paciente</h5>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Nombre Completo</label>
+                    <input type="text" name="name" class="form-control rounded-3" placeholder="Ej. Juan Pérez" required style="padding: 11px 15px;">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Correo Electrónico</label>
+                    <input type="email" name="email" class="form-control rounded-3" placeholder="correo@ejemplo.com" required style="padding: 11px 15px;">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Teléfono / WhatsApp</label>
+                    <input type="tel" name="phone" class="form-control rounded-3" placeholder="+51 900 000 000" required style="padding: 11px 15px;">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Tipo de Examen o Perfil</label>
+                    <select name="department" class="form-select rounded-3" required style="padding: 11px 15px;">
+                      <option value="" selected disabled>Seleccionar análisis</option>
+                      <option value="analisis-rutina">Análisis Clínicos de Rutina</option>
+                      <option value="perfil-completo">Perfil Bioquímico Completo</option>
+                      <option value="hormonas">Perfil Hormonal / TIroides</option>
+                      <option value="microbiologia">Microbiología / Cultivos</option>
+                      <option value="pcr-molecular">Pruebas Moleculares / PCR</option>
+                      <option value="ocupacional">Salud Ocupacional</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 text-muted opacity-25">
+
+              <!-- Paso 3: Fecha y Observaciones -->
+              <div class="step-section mb-4">
+                <div class="d-flex align-items-center mb-3">
+                  <span class="badge bg-primary rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 28px; height: 28px;">3</span>
+                  <h5 class="fw-bold m-0" style="color: #0b2545;">Fecha y Observaciones</h5>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Fecha Preferida</label>
+                    <input type="date" name="date" class="form-control rounded-3" required style="padding: 11px 15px;">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label small fw-semibold text-secondary">Horario Preferido</label>
+                    <select name="time_slot" class="form-select rounded-3" required style="padding: 11px 15px;">
+                      <option value="" selected disabled>Seleccionar horario</option>
+                      <option value="temprano">6:30 AM - 8:30 AM (Recomendado para Ayuno)</option>
+                      <option value="manana">8:30 AM - 11:30 AM</option>
+                      <option value="tarde">2:00 PM - 5:00 PM</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label small fw-semibold text-secondary">Dirección o Detalles Adicionales (Opcional)</label>
+                    <textarea name="message" class="form-control rounded-3" rows="3" placeholder="Si elegiste atención a domicilio escribe tu dirección aquí, o indica si tienes alguna condición especial..."></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="loading">Cargando...</div>
+              <div class="error-message"></div>
+              <div class="sent-message alert alert-success rounded-3 border-0">¡Reserva enviada con éxito! Nos comunicaremos contigo para confirmar.</div>
+
+              <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold rounded-3 shadow-sm py-3 mt-3" style="background: linear-gradient(135deg, #0d6efd, #0a58ca); border: none;">
+                <i class="bi bi-calendar-check me-2"></i> CONFIRMAR RESERVA
+              </button>
+
+            </form>
+
           </div>
         </div>
-      </div>
-      <nav class="breadcrumbs">
-        <div class="container">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li class="current">Appointment</li>
-          </ol>
-        </div>
-      </nav>
-    </div><!-- End Page Title -->
 
-    <!-- Appointmnet Section -->
-    <section id="appointmnet" class="appointmnet section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <div class="booking-wrapper">
-              <div class="booking-header text-center" data-aos="fade-up" data-aos-delay="200">
-                <h2>Schedule Your Appointment</h2>
-                <p>Book your medical appointment in just a few simple steps. Our experienced healthcare professionals
-                  are ready to provide you with the best care possible.</p>
-              </div>
-
-              <div class="booking-steps" data-aos="fade-up" data-aos-delay="300">
-                <div class="step">
-                  <div class="step-icon">
-                    <i class="bi bi-calendar-check"></i>
-                  </div>
-                  <div class="step-content">
-                    <h4>Select Service</h4>
-                    <p>Choose the medical service you need</p>
+        <!-- Columna Lateral (FAQ y Contacto Rápido) -->
+        <div class="col-lg-4" data-aos="fade-left" data-aos-delay="250">
+          <div class="d-flex flex-column gap-4">
+            
+            <!-- Card de FAQ Rápido -->
+            <div class="bg-white p-4 rounded-4 border shadow-sm">
+              <h5 class="fw-bold mb-3 text-dark d-flex align-items-center">
+                <i class="bi bi-question-circle text-primary me-2"></i> Preguntas Frecuentes
+              </h5>
+              
+              <div class="accordion accordion-flush" id="faqAccordion">
+                
+                <div class="accordion-item border-0 mb-2">
+                  <h6 class="accordion-header">
+                    <button class="accordion-button collapsed p-2 fw-semibold text-dark rounded-2 bg-light fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                      ¿Cuántas horas de ayuno necesito?
+                    </button>
+                  </h6>
+                  <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body p-2 small text-muted">
+                      Para la mayoría de análisis sanguíneos (glucosa, perfil lipídico) se requieren entre 8 a 12 horas de ayuno.
+                    </div>
                   </div>
                 </div>
-                <div class="step">
-                  <div class="step-icon">
-                    <i class="bi bi-clock"></i>
-                  </div>
-                  <div class="step-content">
-                    <h4>Pick Date &amp; Time</h4>
-                    <p>Select your preferred appointment slot</p>
+
+                <div class="accordion-item border-0 mb-2">
+                  <h6 class="accordion-header">
+                    <button class="accordion-button collapsed p-2 fw-semibold text-dark rounded-2 bg-light fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                      ¿Cómo funciona la toma a domicilio?
+                    </button>
+                  </h6>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body p-2 small text-muted">
+                      Un especialista capacitado acude a tu domicilio con el material estéril necesario en el horario acordado.
+                    </div>
                   </div>
                 </div>
-                <div class="step">
-                  <div class="step-icon">
-                    <i class="bi bi-person-check"></i>
-                  </div>
-                  <div class="step-content">
-                    <h4>Confirm Details</h4>
-                    <p>Provide your information and confirm</p>
+
+                <div class="accordion-item border-0">
+                  <h6 class="accordion-header">
+                    <button class="accordion-button collapsed p-2 fw-semibold text-dark rounded-2 bg-light fs-7" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                      ¿Cuándo entregan los resultados?
+                    </button>
+                  </h6>
+                  <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body p-2 small text-muted">
+                      La mayoría de pruebas de rutina están listas el mismo día y se envían por correo o WhatsApp.
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div class="appointment-form" data-aos="fade-up" data-aos-delay="400">
-                <form action="forms/book-appointment.php" method="post" class="php-email-form">
-                  <div class="row gy-4">
-                    <div class="col-md-6">
-                      <input type="text" name="name" class="form-control" placeholder="Full Name" required="">
-                    </div>
-                    <div class="col-md-6">
-                      <input type="email" name="email" class="form-control" placeholder="Email Address" required="">
-                    </div>
-                    <div class="col-md-6">
-                      <input type="tel" name="phone" class="form-control" placeholder="Phone Number" required="">
-                    </div>
-                    <div class="col-md-6">
-                      <select name="department" class="form-select" required="">
-                        <option value="">Select Department</option>
-                        <option value="general">General Consultation</option>
-                        <option value="cardiology">Cardiology</option>
-                        <option value="neurology">Neurology</option>
-                        <option value="orthopedics">Orthopedics</option>
-                        <option value="pediatrics">Pediatrics</option>
-                        <option value="dermatology">Dermatology</option>
-                        <option value="oncology">Oncology</option>
-                      </select>
-                    </div>
-                    <div class="col-md-6">
-                      <input type="date" name="date" class="form-control" required="">
-                    </div>
-                    <div class="col-md-6">
-                      <select name="doctor" class="form-select" required="">
-                        <option value="">Select Doctor</option>
-                        <option value="dr-sarah-johnson">Dr. Sarah Johnson</option>
-                        <option value="dr-michael-chen">Dr. Michael Chen</option>
-                        <option value="dr-emily-davis">Dr. Emily Davis</option>
-                        <option value="dr-robert-smith">Dr. Robert Smith</option>
-                        <option value="dr-lisa-brown">Dr. Lisa Brown</option>
-                        <option value="dr-david-wilson">Dr. David Wilson</option>
-                        <option value="dr-maria-rodriguez">Dr. Maria Rodriguez</option>
-                      </select>
-                    </div>
-                    <div class="col-12">
-                      <textarea name="message" class="form-control" rows="4"
-                        placeholder="Additional notes or symptoms (optional)"></textarea>
-                    </div>
-                    <div class="col-12">
-                      <div class="loading">Loading</div>
-                      <div class="error-message"></div>
-                      <div class="sent-message">Your appointment has been scheduled. Thank you!</div>
-                      <button type="submit" class="btn-book">Book Appointment Now</button>
-                    </div>
-                  </div>
-                </form>
               </div>
-
-              <div class="emergency-info" data-aos="fade-up" data-aos-delay="500">
-                <p><i class="bi bi-exclamation-triangle"></i> For medical emergencies, please call <strong>911</strong>
-                  or go to the nearest emergency room.</p>
-              </div>
-
             </div>
-          </div>
-        </div>
 
-      </div>
-
-    </section><!-- /Appointmnet Section -->
-
-  </main>
-
-  <footer id="footer" class="footer-16 footer position-relative">
-
-    <div class="container">
-
-      <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
-        <div class="row align-items-start">
-
-          <div class="col-lg-5">
-            <div class="brand-section">
-              <a href="index.html" class="logo d-flex align-items-center mb-4">
-                <span class="sitename">Clinic</span>
+            <!-- Card Contacto Directo WhatsApp -->
+            <div class="p-4 rounded-4 text-center border" style="background: #e8f5e9; border-color: #c8e6c9 !important;">
+              <div class="icon-box mx-auto mb-2 text-success" style="font-size: 2.2rem;">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+              <h6 class="fw-bold text-success mb-1">¿Prefieres agendar por WhatsApp?</h6>
+              <p class="small text-muted mb-3">Chatea directamente con nuestro personal de recepción.</p>
+              <a href="https://wa.me/51987654321" target="_blank" class="btn btn-success fw-bold w-100 rounded-3 py-2">
+                Escribir por WhatsApp
               </a>
-              <p class="brand-description">Crafting exceptional digital experiences through thoughtful design and
-                innovative solutions that elevate your brand presence.</p>
+            </div>
 
-              <div class="contact-info mt-5">
-                <div class="contact-item">
-                  <i class="bi bi-geo-alt"></i>
-                  <span>123 Creative Boulevard, Design District, NY 10012</span>
-                </div>
-                <div class="contact-item">
-                  <i class="bi bi-telephone"></i>
-                  <span>+1 (555) 987-6543</span>
-                </div>
-                <div class="contact-item">
-                  <i class="bi bi-envelope"></i>
-                  <span>hello@designstudio.com</span>
-                </div>
-              </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section><!-- /Appointment Section -->
+
+</main>
+
+<footer id="footer" class="footer-dark-premium position-relative">
+
+  <!-- BANNER CON ANIMACIÓN Y CARRO MÁS GRANDE -->
+  <div class="delivery-cinematic-banner">
+    <div class="container">
+      <div class="cinematic-card" data-aos="fade-up">
+        
+        <div class="cinematic-horizon"></div>
+        
+        <div class="row align-items-center g-4 position-relative style-z-index">
+          
+          <!-- Lado Izquierdo: El carril del coche (Agrandado) -->
+          <div class="col-lg-5 col-md-5 position-relative overflow-hidden mobile-height-fix">
+            <div class="cinematic-car-wrapper">
+              <img src="assets/img/car.png" alt="Clinic Delivery ILABMEDIC" class="cinematic-car-asset">
+              <div class="car-speed-trail"></div>
+            </div>
+          </div>
+          
+          <!-- Lado Derecho: Contenido dinámico -->
+          <div class="col-lg-7 col-md-7 text-center text-md-start text-content-padding">
+            <div class="live-pulse-badge">
+              <span class="pulse-core"></span>
+              <span>Atención Domiciliaria</span>
+            </div>
+            <h3 class="cinematic-main-title">¡Quédate en casa... nosotros vamos a tu domicilio!</h3>
+            <div class="cinematic-time-display">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Toma de muestras rápidas en Los Olivos y Lima Norte</span>
             </div>
           </div>
 
-          <div class="col-lg-7">
-            <div class="footer-nav-wrapper">
-              <div class="row">
+        </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
-                    <h6>Studio</h6>
-                    <nav class="footer-nav">
-                      <a href="#!">Our Story</a>
-                      <a href="#!">Design Process</a>
-                      <a href="#!">Portfolio</a>
-                      <a href="#!">Case Studies</a>
-                      <a href="#!">Awards</a>
-                    </nav>
-                  </div>
-                </div>
+      </div>
+    </div>
+  </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
-                    <h6>Services</h6>
-                    <nav class="footer-nav">
-                      <a href="#!">Brand Identity</a>
-                      <a href="#!">Web Design</a>
-                      <a href="#!">Mobile Apps</a>
-                      <a href="#!">Digital Strategy</a>
-                      <a href="#!">Consultation</a>
-                    </nav>
-                  </div>
-                </div>
+  <!-- SECCIÓN PRINCIPAL DEL FOOTER -->
+  <div class="container principal-footer-grid">
+    <div class="row g-4 g-lg-5">
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
-                    <h6>Resources</h6>
-                    <nav class="footer-nav">
-                      <a href="#!">Design Blog</a>
-                      <a href="#!">Style Guide</a>
-                      <a href="#!">Free Assets</a>
-                      <a href="#!">Tutorials</a>
-                      <a href="#!">Inspiration</a>
-                    </nav>
-                  </div>
-                </div>
+      <!-- Columna Corporativa -->
+      <div class="col-lg-4 col-md-12">
+        <div class="brand-clean-block">
+          <a href="index.html" class="brand-text-logo-dark text-decoration-none">ILABMEDIC<span>.</span></a>
+          <p class="brand-editorial-text">
+            Experiencias de salud excepcionales combinando atención humana profesional, innovación científica constante y un profundo compromiso con la tranquilidad de tu hogar.
+          </p>
+          <hr class="divider-line-dark">
+          <ul class="clean-contact-list p-0">
+            <li><i class="bi bi-geo-alt-fill"></i> Los Olivos / Lima Norte</li>
+            <li><i class="bi bi-telephone-fill"></i> Central Telefónica &amp; WhatsApp</li>
+            <li><i class="bi bi-envelope-fill"></i> contacto@ilabmedic.com</li>
+          </ul>
+        </div>
+      </div>
 
-                <div class="col-6 col-lg-3">
-                  <div class="nav-column">
-                    <h6>Connect</h6>
-                    <nav class="footer-nav">
-                      <a href="#!">Start Project</a>
-                      <a href="#!">Schedule Call</a>
-                      <a href="#!">Join Newsletter</a>
-                      <a href="#!">Follow Updates</a>
-                      <a href="#!">Partnership</a>
-                    </nav>
-                  </div>
-                </div>
+      <!-- Columnas de Enlaces -->
+      <div class="col-lg-8 col-md-12">
+        <div class="row row-cols-2 row-cols-sm-4 g-4">
+          <div class="col">
+            <h6 class="footer-title-uppercase">Nosotros</h6>
+            <div class="footer-nav-clean d-flex flex-column gap-2">
+              <a href="#!">Calidad y Ética</a>
+              <a href="#!">Equipo Profesional</a>
+            </div>
+          </div>
 
+          <div class="col">
+            <h6 class="footer-title-uppercase">Análisis</h6>
+            <div class="footer-nav-clean d-flex flex-column gap-2">
+              <a href="#!">Bioquímica Clínica</a>
+              <a href="#!">Perfil Hepático</a>
+              <a href="#!">Perfil Renal</a>
+              <a href="#!">Chequeos Integrales</a>
+            </div>
+          </div>
+
+          <div class="col">
+            <h6 class="footer-title-uppercase">Pacientes</h6>
+            <div class="footer-nav-clean d-flex flex-column gap-2">
+              <a href="#!">Resultados Online</a>
+              <a href="#!">Toma a Domicilio</a>
+              <a href="#!">Indicaciones Previas</a>
+            </div>
+          </div>
+
+          <div class="col">
+            <h6 class="footer-title-uppercase">Contacto</h6>
+            <div class="footer-nav-clean d-flex flex-column gap-2">
+              <a href="appointment.html" class="highlight-link">Agendar Cita</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BARRA DE COMPLIANCE LEGAL & LIBRO DE RECLAMACIONES -->
+  <div class="footer-legal-compliance-bar">
+    <div class="container">
+      <div class="compliance-wrapper-inner py-4">
+        <div class="row align-items-center g-3">
+          
+          <!-- Copyright -->
+          <div class="col-md-5 text-center text-md-start">
+            <p class="copyright-muted-text mb-0">© ILABMEDIC Laboratorio Especializado S.A.C. Todos los derechos reservados.</p>
+          </div>
+
+          <!-- Enlaces de políticas + Libro -->
+          <div class="col-md-7">
+            <div class="legal-actions-flex-container">
+              <div class="policy-links-group">
+                <a href="#!">Política de Privacidad</a>
+                <a href="#!">Términos de Servicio</a>
+                <a href="#!">Política de Cookies</a>
               </div>
+              
+              <!-- BOTÓN PREMIUM DEL LIBRO DE RECLAMACIONES -->
+              <a href="libro-de-reclamaciones.html" class="dark-claims-book-btn">
+                <i class="bi bi-book-half"></i>
+                <span>Libro de Reclamaciones</span>
+              </a>
             </div>
           </div>
 
         </div>
       </div>
-
     </div>
+  </div>
 
-    <div class="footer-bottom">
-      <div class="container">
-        <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
-          <div class="row align-items-center">
+</footer>
 
-            <div class="col-lg-6">
-              <div class="copyright">
-                <p>© <span class="sitename">Clinic</span>. All rights reserved.</p>
-              </div>
-            </div>
+<!-- HOJA DE ESTILOS DE VANGUARDIA (MÓVIL PRIMERO) -->
+<style>
+/* --- VARIABLES Y CONFIGURACIÓN GENERAL --- */
+/* ==========================================================================
+   VARIABLES DE COLOR Y BASE
+   ========================================================================== */
+:root {
+  --color-primary: #07bbcc;   /* Cyan Neoclínico */
+  --color-accent: #fba500;    /* Ámbar / Naranja Cálido */
+  --color-gray: #797979;      /* Gris Técnico */
+  --color-dark-bg: #0c1317;   /* Fondo Base Oscuro */
+  --color-card-bg: #132027;   /* Fondo Tarjetas */
+}
 
-            <div class="col-lg-6">
-              <div class="legal-links">
-                <a href="#!">Privacy Policy</a>
-                <a href="#!">Terms of Service</a>
-                <a href="#!">Cookie Policy</a>
-                <div class="credits">
-                  <!-- All the links in the footer should remain intact. -->
-                  <!-- You can delete the links only if you've purchased the pro version. -->
-                  <!-- Licensing information: https://bootstrapmade.com/license/ -->
-                  <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-                  Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>. Distributed by <a
-                    href="https://themewagon.com" target="_blank">ThemeWagon</a>
-                </div>
-              </div>
-            </div>
+.footer-dark-premium {
+  background-color: var(--color-dark-bg);
+  padding-top: 50px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #d1d5db;
+  overflow: hidden;
+  border-top: 3px solid var(--color-primary);
+}
 
-          </div>
-        </div>
-      </div>
-    </div>
+/* ==========================================================================
+   BANNER CINEMÁTICO (ATENCIÓN A DOMICILIO)
+   ========================================================================== */
+.delivery-cinematic-banner {
+  margin-bottom: 50px;
+  padding: 0 15px;
+}
 
-  </footer>
+.cinematic-card {
+  background: linear-gradient(135deg, var(--color-card-bg) 0%, #0a1014 100%);
+  border-radius: 20px;
+  padding: 40px 30px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--color-primary), transparent 85%);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.cinematic-horizon {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--color-primary) 50%, transparent 100%);
+}
+
+.style-z-index {
+  z-index: 2;
+}
+
+/* --- ANIMACIÓN Y CARRO MÁS GRANDE --- */
+.cinematic-car-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 140px;
+}
+
+.cinematic-car-asset {
+  width: 260px; /* Tamaño significativamente más grande */
+  max-width: 100%;
+  height: auto;
+  z-index: 2;
+  filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.6));
+  animation: cinematicDrive 5s cubic-bezier(0.45, 0, 0.15, 1) infinite;
+}
+
+.car-speed-trail {
+  position: absolute;
+  left: 0;
+  top: 55%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 20px;
+  background: linear-gradient(90deg, var(--color-accent) 0%, transparent 100%);
+  filter: blur(6px);
+  z-index: 1;
+  opacity: 0.6;
+  animation: trailDrive 5s cubic-bezier(0.45, 0, 0.15, 1) infinite;
+}
+
+@keyframes cinematicDrive {
+  0% {
+    transform: translateX(-120%) scale(0.9);
+  }
+  30%, 70% {
+    transform: translateX(0) scale(1);
+  }
+  100% {
+    transform: translateX(120%) scale(1.02);
+  }
+}
+
+@keyframes trailDrive {
+  0% { 
+    transform: translate(-120%, -50%) scaleX(1.8); 
+    opacity: 0; 
+  }
+  30%, 70% { 
+    transform: translate(-30px, -50%) scaleX(1); 
+    opacity: 0.8; 
+  }
+  100% { 
+    transform: translate(120%, -50%) scaleX(1.8); 
+    opacity: 0; 
+  }
+}
+
+.cinematic-card:hover .cinematic-car-asset,
+.cinematic-card:hover .car-speed-trail {
+  animation-play-state: paused;
+}
+
+/* Tipografía e Indicadores */
+.live-pulse-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(251, 165, 0, 0.12);
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.pulse-core {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  position: relative;
+}
+
+.pulse-core::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: 50%;
+  animation: pulseRipple 1.5s infinite ease-in-out;
+}
+
+@keyframes pulseRipple {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(3.5); opacity: 0; }
+}
+
+.cinematic-main-title {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.cinematic-time-display {
+  color: var(--color-gray);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cinematic-time-display i {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   SECCIÓN PRINCIPAL DE CONTENIDO
+   ========================================================================== */
+.principal-footer-grid {
+  padding-bottom: 50px;
+}
+
+.brand-text-logo-dark {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+.brand-text-logo-dark span {
+  color: var(--color-primary);
+}
+
+.brand-editorial-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gray);
+  margin-top: 12px;
+}
+
+.divider-line-dark {
+  border-color: color-mix(in srgb, var(--color-gray), transparent 70%);
+  margin: 20px 0;
+}
+
+.clean-contact-list li {
+  list-style: none;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clean-contact-list li i {
+  color: var(--color-primary);
+  font-size: 1rem;
+}
+
+.footer-title-uppercase {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer-title-uppercase::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 20px;
+  height: 2px;
+  background-color: var(--color-accent);
+}
+
+.footer-nav-clean a {
+  color: var(--color-gray);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.25s ease;
+}
+
+.footer-nav-clean a:hover {
+  color: var(--color-primary);
+  transform: translateX(3px);
+}
+
+.footer-nav-clean a.highlight-link {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.footer-nav-clean a.highlight-link:hover {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   BARRA LEGAL Y LIBRO DE RECLAMACIONES
+   ========================================================================== */
+.footer-legal-compliance-bar {
+  background-color: #070c0f;
+}
+
+.compliance-wrapper-inner {
+  border-top: 1px solid color-mix(in srgb, var(--color-gray), transparent 80%);
+}
+
+.copyright-muted-text {
+  font-size: 0.85rem;
+  color: var(--color-gray);
+}
+
+.legal-actions-flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.policy-links-group {
+  display: flex;
+  gap: 18px;
+}
+
+.policy-links-group a {
+  color: var(--color-gray);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.policy-links-group a:hover {
+  color: var(--color-primary);
+}
+
+/* BOTÓN DESTACADO LIBRO DE RECLAMACIONES */
+.dark-claims-book-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-accent);
+  color: #000000;
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.dark-claims-book-btn i {
+  font-size: 1.1rem;
+}
+
+.dark-claims-book-btn:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(7, 187, 204, 0.3);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   ADAPTABILIDAD RESPONSIVA
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .legal-actions-flex-container {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .cinematic-car-asset {
+    width: 200px;
+  }
+
+  .cinematic-main-title {
+    font-size: 1.4rem;
+  }
+
+  .cinematic-time-display {
+    justify-content: center;
+  }
+
+  .footer-title-uppercase::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-nav-clean {
+    text-align: center;
+  }
+
+  .policy-links-group {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+</style>
 
   <!-- Scroll Top -->
   <a href="#!" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
